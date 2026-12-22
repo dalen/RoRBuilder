@@ -14,6 +14,7 @@
     611,
     500,
     8339,
+    8361,
     503,
     608,
     8333,
@@ -317,6 +318,21 @@
       "note": "Target must have a Blessing",
       "description": "You sever one Blessing from your enemy and inflict 134 damage",
       "category": "Ability"
+    },
+    {
+      "id": 8361,
+      "image": "https://armory.returnofreckoning.com/icon/22708",
+      "name": "Feed on the Weary",
+      "type": "Buff",
+      "spec": "Core Ability",
+      "minrank": "15",
+      "cost": "Tactic",
+      "range": "Self",
+      "incant": "Passive",
+      "cooldown": "No cooldown",
+      "note": "",
+      "description": "Dizzying Blow will now drain 40 Action Points, and you will gain as many action points as the victim lost.",
+      "category": "CareerTactic"
     },
     {
       "id": 503,

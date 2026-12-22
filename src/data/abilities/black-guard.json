@@ -706,7 +706,7 @@
       "incant": "Instant cast",
       "cooldown": "No cooldown",
       "note": "Costs 20 Hatred",
-      "description": "A merciless attack that weakens your target, dealing 269 damage and reducing their Toughness by 150 for 20 seconds.",
+      "description": "A merciless attack that weakens your target, dealing 269 damage and reducing their Toughness by 150 for 20 seconds. While wielding a Glaive,Pitiless Strike applies a buff to yourself lasting 5 seconds and stacking up to two times. Each stack increases the Hatred cost by 50% and the damage by 25% of Pitiless Strike.",
       "category": "Ability"
     },
     {

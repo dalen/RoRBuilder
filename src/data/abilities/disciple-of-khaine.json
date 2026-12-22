@@ -142,7 +142,7 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "Only usable on Siege Engines",
-      "description": "Siege Targetted cleanse. Removes two siege specific debuffs from a friendly siege engine.",
+      "description": "Siege Targeted cleanse. Removes two siege specific debuffs from a friendly siege engine.",
       "category": "Ability"
     },
     {
@@ -897,7 +897,7 @@
     },
     {
       "id": 9568,
-      "image": "https://armory.returnofreckoning.com/icon/10934",
+      "image": "https://armory.returnofreckoning.com/icon/11058",
       "name": "Fist of Khaine",
       "type": "Damaging",
       "spec": "Path of Torture",
@@ -997,7 +997,7 @@
       "incant": "1.0s cast",
       "cooldown": "No cooldown",
       "note": "Requires 25 Soul Essence<br>Requires Dual Wield",
-      "description": "Curses all targets within 25 feet of you for 444 damage over 9 seconds. Increases your chance to critically hit affected enemies with Essence Lash by 10%.",
+      "description": "Curses all targets within 25 feet of you for 444 damage damage over 9 seconds. Increases your chance to critically hit affected enemies with Essence Lash by 10%.",
       "category": "Ability"
     },
     {
@@ -1267,7 +1267,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Khaine’s Force and Consume Essence now additionally heal allies for 77 health over 3 seconds.",
+      "description": "Khaine’s Force and Consume Essence now additionally heal allies for 291 health over 3 seconds.",
       "category": "CareerTactic"
     },
     {

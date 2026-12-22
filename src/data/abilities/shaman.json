@@ -92,7 +92,7 @@
       "optionalAbilities": {
         "lvl1": 1955,
         "lvl2": 1933,
-        "lvl3": 1956,
+        "lvl3": 35580,
         "lvl4": 1917,
         "lvl5": 1949,
         "lvl6": 1935,
@@ -136,7 +136,7 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "Only usable on Siege Engines",
-      "description": "Siege Targetted cleanse. Removes two siege specific debuffs from a friendly siege engine.",
+      "description": "Siege Targeted cleanse. Removes two siege specific debuffs from a friendly siege engine.",
       "category": "Ability"
     },
     {
@@ -1048,10 +1048,10 @@
       "minrank": "4",
       "cost": "30 Action Points",
       "range": "100ft range",
-      "incant": "2.0s cast",
+      "incant": "1.5s cast",
       "cooldown": "No cooldown",
       "note": "Builds Mork's Waaagh!<br>Gork's Waaagh! increases effectiveness.",
-      "description": "Deals 377 Elemental damage to your target, and heals your defensive target for 150% of the damage done.<BR><BR>1-4 Gork's Waaagh!: 25% Cast Time reduction.<BR>5 Gork's Waaagh!: 50% Cast Time reduction and your outgoing healing is increased by 20% for 6 seconds.",
+      "description": "Deals 284 Elemental damage to your target, and heals your defensive target for 150% of the damage done.<BR><BR>1-4 Gork's Waaagh!: 25% Cast Time reduction.<BR>5 Gork's Waaagh!: 50% Cast Time reduction and your outgoing healing is increased by 20% for 6 seconds.",
       "category": "Ability"
     },
     {
@@ -1141,7 +1141,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "I'll Take That! now has a Base heal of 656 health and Bleed Fer' Me heals your friendly target for  1242 health over 24 seconds. I'll Take That! can be cast while moving, but the damage output from I'll Take That! and Bleed Fer' Me is reduced by 25%.",
+      "description": "I'll Take That! now has a Base heal of 626 health, can be cast while moving and has its damage reduced by 25%. Scuse Me! no longer deals damage, instead it heals Group Members for 718 health and other allies for 479 health. Gork's Waaagh! increases Scuse Me!'s healing.",
       "category": "CareerTactic"
     },
     {
@@ -1160,10 +1160,10 @@
       "category": "Ability"
     },
     {
-      "id": 1956,
+      "id": 35580,
       "image": "https://armory.returnofreckoning.com/icon/22708",
-      "name": "You Really Got Nuthin",
-      "type": "Debuff",
+      "name": "Better Than Nuffin'",
+      "type": "Buff",
       "spec": "Path of Da Green",
       "minrank": "1",
       "cost": "Tactic",
@@ -1171,7 +1171,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Reduces You Got Nuthin's cooldown time by 10 seconds and deals an additional 390 Elemental damage over 5 seconds.",
+      "description": "Whenever you deal damage with a direct damage ability from Path of Da Green, you heal all group members within 100 feet for 297 over 3 seconds. 'Ey, Quit Bleedin's healing now scales with Intelligence.",
       "category": "CareerTactic"
     },
     {
@@ -1211,7 +1211,7 @@
       "type": "Damaging",
       "spec": "Path of Da Green",
       "minrank": "1",
-      "cost": "50 Action Points",
+      "cost": "40 Action Points",
       "range": "80ft range",
       "incant": "1.5s cast",
       "cooldown": "5s cooldown",

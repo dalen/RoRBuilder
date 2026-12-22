@@ -91,7 +91,7 @@
       "optionalAbilities": {
         "lvl1": 9291,
         "lvl2": 9269,
-        "lvl3": 9295,
+        "lvl3": 35584,
         "lvl4": 9253,
         "lvl5": 9292,
         "lvl6": 9274,
@@ -134,7 +134,7 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "Only usable on Siege Engines",
-      "description": "Siege Targetted cleanse. Removes two siege specific debuffs from a friendly siege engine.",
+      "description": "Siege Targeted cleanse. Removes two siege specific debuffs from a friendly siege engine.",
       "category": "Ability"
     },
     {
@@ -599,7 +599,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Drain Magic will now siphon energy from an area 0 feet around your initial target, but will only drain 70 Action Points over 7 seconds from each target.",
+      "description": "Drain Magic will now siphon energy from an area 20 feet around your initial target, but will only drain 70 Action Points over 7 seconds from each target.",
       "category": "CareerTactic"
     },
     {
@@ -1031,10 +1031,10 @@
       "minrank": "4",
       "cost": "30 Action Points",
       "range": "100ft range",
-      "incant": "2.0s cast",
+      "incant": "1.5s cast",
       "cooldown": "No cooldown",
       "note": "Builds Force<br>Tranquility increases effectiveness.",
-      "description": "Deals 377 Spirit damage to your target, and heals your defensive target for 150% of the damage done.<BR><BR>1-4 Tranquility: 25% Cast Time reduction.<BR>5 Tranquility: 50% Cast Time reduction and your outgoing healing is increased by 20% for 6 seconds.",
+      "description": "Deals 284 Spirit damage to your target, and heals your defensive target for 150% of the damage done.<BR><BR>1-4 Tranquility: 25% Cast Time reduction.<BR>5 Tranquility: 50% Cast Time reduction and your outgoing healing is increased by 20% for 6 seconds.",
       "category": "Ability"
     },
     {
@@ -1109,7 +1109,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Balance Essence now has a Base heal of 656 health and Transfer Force heals your friendly target for 1242 health over 24 seconds. Balance Essence can be cast while moving, but the damage output from Balance Essence and Transfer Force is reduced by 25%.",
+      "description": "Balance Essence now has a Base heal of 626 health, can be cast while moving and has its damage reduced by 25%. Storm of Cronos no longer deals damage, instead it heals Group Members for 718 health and other allies for 479 health. Tranquility increases Storm of Cronos' healing.",
       "category": "CareerTactic"
     },
     {
@@ -1128,7 +1128,7 @@
       "category": "Ability"
     },
     {
-      "id": 9295,
+      "id": 35584,
       "image": "https://armory.returnofreckoning.com/icon/22706",
       "name": "Arcing Power",
       "type": "Buff",
@@ -1139,7 +1139,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Whenever one of your direct damaging spells hits an enemy, your defensive target will become healed for 33% of the damage that you dealt. Balance Essence and Transfer Force have a 10% reduced chance to be defended against. ",
+      "description": "Whenever you deal damage with a direct damage ability from Path of Vaul, you heal all group members within 100 feet for 297 over 3 seconds. Lambent Aura’s healing now scales with Intelligence.",
       "category": "CareerTactic"
     },
     {
@@ -1179,7 +1179,7 @@
       "type": "Damaging",
       "spec": "Path of Vaul",
       "minrank": "1",
-      "cost": "50 Action Points",
+      "cost": "40 Action Points",
       "range": "80ft range",
       "incant": "1.5s cast",
       "cooldown": "5s cooldown",

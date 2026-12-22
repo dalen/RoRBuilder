@@ -127,7 +127,7 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "Not usable on Siege Rams or Oil",
-      "description": "Siege Targetted buff. Increases damage done by that siege engine by 2% for 10 seconds.",
+      "description": "Siege Targeted buff. Increases damage done by that siege engine by 2% for 10 seconds.",
       "category": "Ability"
     },
     {
@@ -142,7 +142,7 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "Not usable on Siege Rams or Oil",
-      "description": "Siege Targetted debuff. Increases the cooldown times of that siege engine by 50% for 10 seconds",
+      "description": "Siege Targeted debuff. Increases the cooldown times of that siege engine by 50% for 10 seconds",
       "category": "Ability"
     },
     {
@@ -157,7 +157,7 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "Not usable on Siege Rams or Oil",
-      "description": "Siege Targetted debuff. Decreases damage done by that siege engine to 98% for 10 seconds.",
+      "description": "Siege Targeted debuff. Decreases damage done by that siege engine to 98% for 10 seconds.",
       "category": "Ability"
     },
     {
@@ -262,7 +262,7 @@
       "incant": "1.0s cast",
       "cooldown": "5s cooldown",
       "note": "",
-      "description": "Summons a daemonic minion who specializes in powerful moderate range Spiritual attacks. This minion is confined to its summoning circle and cannot move. The daemonic minion gains 100% of your Intelligence from item bonuses and 100% of your Wounds from item bonuses. While you are within 25 feet of your minion, your damage is increased by 20% and the AP cost of your abilities is reduced by 0. Otherwise while you are within 45 feet of your minion, your damage is increased by 0%.",
+      "description": "Summons a daemonic minion who specializes in powerful moderate range Spiritual attacks. This minion is confined to its summoning circle and cannot move. The daemonic minion gains 100% of your Intelligence from item bonuses and 100% of your Wounds from item bonuses. While you are within 25 feet of your minion, your damage is increased by 20% and the AP cost of your abilities is reduced by 5. Otherwise while you are within 45 feet of your minion, your damage is increased by 10%.",
       "category": "Ability"
     },
     {
@@ -1147,12 +1147,12 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Your Blue Horror spews out a cone of daemonic energy that inflicts 214 Spirit damage to targets up to 40 feet in front of Horror.",
+      "description": "Your Blue Horror spews a cone of daemonic energy, inflicting 214 Spirit damage on targets up to 40 feet in front of your Blue Horror.",
       "category": "Ability"
     },
     {
       "id": 8492,
-      "image": "https://armory.returnofreckoning.com/icon/5309",
+      "image": "https://armory.returnofreckoning.com/icon/11057",
       "name": "Daemonic Armor",
       "type": "Enchantment",
       "spec": "Path of Daemonology",

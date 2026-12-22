@@ -116,7 +116,7 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "Not usable on Siege Rams or Oil",
-      "description": "Siege Targetted buff. Increases damage done by that siege engine by 2% for 10 seconds.",
+      "description": "Siege Targeted buff. Increases damage done by that siege engine by 2% for 10 seconds.",
       "category": "Ability"
     },
     {
@@ -131,7 +131,7 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "Not usable on Siege Rams or Oil",
-      "description": "Siege Targetted debuff. Increases the cooldown times of that siege engine by 50% for 10 seconds",
+      "description": "Siege Targeted debuff. Increases the cooldown times of that siege engine by 50% for 10 seconds",
       "category": "Ability"
     },
     {
@@ -146,7 +146,7 @@
       "incant": "Instant cast",
       "cooldown": "30s cooldown",
       "note": "Not usable on Siege Rams or Oil",
-      "description": "Siege Targetted debuff. Decreases damage done by that siege engine to 98% for 10 seconds.",
+      "description": "Siege Targeted debuff. Decreases damage done by that siege engine to 98% for 10 seconds.",
       "category": "Ability"
     },
     {
@@ -166,7 +166,7 @@
     },
     {
       "id": 9490,
-      "image": "https://armory.returnofreckoning.com/icon/10962",
+      "image": "https://armory.returnofreckoning.com/icon/11053",
       "name": "Dhar Wind",
       "type": "Damaging",
       "spec": "Core Ability",
@@ -551,7 +551,7 @@
       "incant": "Passive",
       "cooldown": "No cooldown",
       "note": "",
-      "description": "Grip of Fear now deals 231 damage and hits up to 6 players. The root no longer breaks when the enemy takes damage, but has its duration reduced by 2 seconds.",
+      "description": "Grip of Fear now deals 231 Spirit damage and hits up to 6 players. The root no longer breaks when the enemy takes damage, but has its duration reduced by 2 seconds.",
       "category": "CareerTactic"
     },
     {

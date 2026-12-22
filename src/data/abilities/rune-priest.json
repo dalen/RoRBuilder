@@ -140,7 +140,7 @@
       "incant": "Instant cast",
       "cooldown": "20s cooldown",
       "note": "Only usable on Siege Engines",
-      "description": "Siege Targetted cleanse. Removes two siege specific debuffs from a friendly siege engine.",
+      "description": "Siege Targeted cleanse. Removes two siege specific debuffs from a friendly siege engine.",
       "category": "Ability"
     },
     {
@@ -470,7 +470,7 @@
       "incant": "Instant cast",
       "cooldown": "3m cooldown",
       "note": "",
-      "description": "You will take only 50% damage and your abilities will cost 25% fewer Action Points for 10 seconds. During this time you generate almost no threat, and can not be set back while casting.",
+      "description": "You will take only 50% damage, but also deal 50% less damage. Your abilities will cost 25% fewer Action Points for 10 seconds. During this time you generate almost no threat, and can not be set back while casting.",
       "category": "Ability"
     },
     {
